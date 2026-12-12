@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090608">
+<title>Happy Birthday, Bhumi ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+:root{--bg:#090608;--panel:#160b10;--red:#e63950;--pink:#ff9aaa;--cream:#fff0e9;--muted:#c7aeb3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#48121f 0%,#170910 38%,var(--bg) 75%);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button{font:inherit}
+#intro{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;position:relative;overflow:hidden}
+.intro-card{max-width:650px;position:relative;z-index:2;padding:44px 24px;border:1px solid #7e283b;border-radius:28px;background:linear-gradient(145deg,rgba(38,12,21,.92),rgba(13,8,11,.94));box-shadow:0 0 70px #a51e3a25}
+.eyebrow{letter-spacing:.35em;text-transform:uppercase;color:var(--pink);font-size:.72rem}
+h1,h2,.script{font-family:'Playfair Display',serif}
+h1{font-size:clamp(3rem,10vw,6.3rem);line-height:.98;margin:20px 0;color:#fff0e9}
+h1 span{display:block;color:var(--red);font-style:italic;text-shadow:0 0 30px #e6395066}
+.intro-card p{color:var(--muted);line-height:1.8;max-width:440px;margin:20px auto 28px}
+.primary,.soft-btn{border:0;border-radius:999px;padding:14px 24px;background:linear-gradient(110deg,#a91632,#f04d65);color:white;font-weight:700;box-shadow:0 8px 28px #e6395040;cursor:pointer}
+.primary:active,.soft-btn:active{transform:scale(.98)}
+.tiny{font-size:.78rem;color:#b9969e;margin-top:18px}
+main{display:none}
+main.show{display:block;animation:fade .9s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+header{text-align:center;padding:82px 20px 45px}
+header h2{font-size:clamp(2.5rem,8vw,5rem);margin:12px 0;color:#fff0e9}
+header h2 em{color:var(--red)}
+.subtitle{color:var(--muted);letter-spacing:.06em}
+.section{width:min(1080px,92%);margin:0 auto;padding:34px 0 55px}
+.section-title{text-align:center;font-family:'Playfair Display',serif;font-size:2rem;margin:0 0 10px}
+.section-note{text-align:center;color:var(--muted);margin:0 0 28px;font-size:.92rem}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.photo{position:relative;overflow:hidden;border-radius:17px;border:1px solid #7c2b3c;background:#1a0c12;min-height:210px;box-shadow:0 10px 35px #0008}
+.photo:nth-child(2n){transform:translateY(13px)}
+.photo img{width:100%;height:100%;min-height:210px;object-fit:cover;display:block;transition:transform .5s}
+.photo:hover img{transform:scale(1.05)}
+.photo:after{content:'♡';position:absolute;right:12px;bottom:8px;color:#fff;font-size:1.4rem;text-shadow:0 2px 8px #000}
+.message-wrap{max-width:760px;margin:20px auto 0;padding:32px 27px;border:1px solid #713044;border-radius:22px;background:linear-gradient(145deg,#1c0d14,#10090d);text-align:center;box-shadow:0 15px 55px #0006}
+.message-wrap p{color:#e8cfd3;line-height:1.9}
+.message-wrap .script{font-size:1.7rem;color:var(--pink);font-style:italic}
+.cake-area{text-align:center;padding:35px 10px 15px}
+.cake{font-size:6rem;display:inline-block;filter:drop-shadow(0 0 20px #ed5260);animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}
+.candle{font-size:1.4rem;animation:glow 1s infinite alternate}
+@keyframes glow{to{filter:drop-shadow(0 0 12px #ffcf75)}}
+.controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0}
+.soft-btn{background:#26101a;border:1px solid #873248;box-shadow:none;color:#ffdce2}
+footer{text-align:center;color:#a98c93;padding:35px 15px 55px;font-size:.82rem}
+.heart{position:fixed;bottom:-35px;z-index:10;pointer-events:none;animation:floatUp linear forwards;color:#ff4d6d;text-shadow:0 0 12px #ff4d6d}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.balloon{position:fixed;bottom:-120px;z-index:1;pointer-events:none;font-size:3rem;animation:balloonUp 12s linear forwards;filter:drop-shadow(0 0 10px #e6395040)}
+@keyframes balloonUp{to{transform:translateY(-125vh) translateX(35px);opacity:.1}}
+#surprise{display:none;margin:20px auto 0;max-width:650px;padding:24px;border:1px dashed #e45b70;border-radius:18px;color:#ffe4e8;background:#260e18;line-height:1.8}
+#surprise.open{display:block;animation:fade .7s ease}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}.photo,.photo img{min-height:190px}.photo:nth-child(2n){transform:none}}
+@media(max-width:390px){.gallery{gap:9px}.photo,.photo img{min-height:165px}}
+</style>
+</head>
+<body>
+<section id="intro">
+  <div class="intro-card">
+    <div class="eyebrow">a little page made with love</div>
+    <h1>Happy Birthday <span>Bhumi!</span></h1>
+    <p>Some people make ordinary days feel special. This little corner of the internet is all yours today. ❤️</p>
+    <button class="primary" onclick="openBirthday()">Open your surprise ✨</button>
+    <div class="tiny">A tiny celebration, just for you</div>
+  </div>
+</section>
+
+<main id="birthday">
+  <header>
+    <div class="eyebrow">today is all about you</div>
+    <h2>To the lovely <em>Bhumi</em> ♡</h2>
+    <div class="subtitle">A gallery of smiles, memories & birthday magic</div>
+  </header>
+
+  <section class="section">
+    <h3 class="section-title">Little moments, lovely memories</h3>
+    <p class="section-note">A few favourite snapshots, collected in one place.</p>
+    <div class="gallery">
+      <div class="photo"><img src="photos/bhumi-1.jpg" alt="Bhumi photo 1"></div>
+      <div class="photo"><img src="photos/bhumi-2.jpg" alt="Bhumi photo 2"></div>
+      <div class="photo"><img src="photos/bhumi-3.jpg" alt="Bhumi photo 3"></div>
+      <div class="photo"><img src="photos/bhumi-4.jpg" alt="Bhumi photo 4"></div>
+      <div class="photo"><img src="photos/bhumi-5.jpg" alt="Bhumi photo 5"></div>
+      <div class="photo"><img src="photos/bhumi-6.jpg" alt="Bhumi photo 6"></div>
+      <div class="photo"><img src="photos/bhumi-7.jpg" alt="Bhumi photo 7"></div>
+      <div class="photo"><img src="photos/bhumi-8.jpg" alt="Bhumi photo 8"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">A birthday note for you</h3>
+    <div class="message-wrap">
+      <div class="script">Dear Bhumi,</div>
+      <p>Happy Birthday! 🥹❤️ I hope your day is filled with laughter, sweet surprises and all the little things that make you happy. Even though we're miles apart, I'm sending you the biggest birthday wishes across the distance. Keep shining, keep smiling and never stop being your wonderful self.</p>
+      <p>May this new year of your life bring beautiful memories, kind people, exciting opportunities and countless reasons to smile. You deserve a day as lovely as your heart.</p>
+      <div class="script">Stay happy, stay magical. ♡</div>
+    </div>
+  </section>
+
+  <section class="section cake-area">
+    <h3 class="section-title">Make a birthday wish!</h3>
+    <div class="cake">🎂</div>
+    <div class="candle">🕯️ ✨ 🕯️</div>
+    <div class="controls">
+      <button class="primary" onclick="showSurprise()">Open your secret message 💌</button>
+      <button class="soft-btn" id="musicBtn" onclick="toggleMusic()">♫ Play birthday melody</button>
+    </div>
+    <div id="surprise">One more thing, Bhumi: never forget how much joy you bring just by being yourself. Here's to a year full of happy chapters, unexpected adventures and dreams coming true. Happy Birthday once again! ❤️</div>
+  </section>
+  <footer>Made especially for Bhumi <span style="color:#f04d65">♥</span> with birthday wishes from afar.</footer>
+</main>
+
+<script>
+function openBirthday(){
+  document.getElementById('intro').style.display='none';
+  document.getElementById('birthday').classList.add('show');
+  window.scrollTo(0,0);
+  startDecorations();
+}
+function showSurprise(){
+  document.getElementById('surprise').classList.toggle('open');
+  for(let i=0;i<12;i++) setTimeout(makeHeart,i*90);
+}
+function makeHeart(){
+  const h=document.createElement('div');h.className='heart';h.textContent=['♥','♡','❤'][Math.floor(Math.random()*3)];
+  h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*22)+'px';h.style.animationDuration=(5+Math.random()*4)+'s';
+  document.body.appendChild(h);setTimeout(()=>h.remove(),9500);
+}
+function makeBalloon(){
+  const b=document.createElement('div');b.className='balloon';b.textContent=['🎈','❤️','🎈'][Math.floor(Math.random()*3)];
+  b.style.left=Math.random()*95+'vw';b.style.animationDuration=(10+Math.random()*7)+'s';
+  document.body.appendChild(b);setTimeout(()=>b.remove(),18000);
+}
+function startDecorations(){
+  for(let i=0;i<12;i++)setTimeout(makeHeart,i*350);
+  for(let i=0;i<7;i++)setTimeout(makeBalloon,i*650);
+  setInterval(makeHeart,1100);setInterval(makeBalloon,2600);
+}
+let audioCtx=null, melodyTimer=null, noteIndex=0;
+const notes=[523.25,523.25,587.33,523.25,698.46,659.25,523.25,523.25,587.33,523.25,783.99,698.46];
+function playNote(){
+  if(!audioCtx)return;
+  const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+  osc.type='sine';osc.frequency.value=notes[noteIndex%notes.length];
+  gain.gain.setValueAtTime(.0001,audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(.10,audioCtx.currentTime+.03);
+  gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.34);
+  osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.36);
+  noteIndex++;
+}
+async function toggleMusic(){
+  const btn=document.getElementById('musicBtn');
+  if(!audioCtx){audioCtx=new (window.AudioContext||window.webkitAudioContext)();}
+  if(melodyTimer){clearInterval(melodyTimer);melodyTimer=null;btn.textContent='♫ Play birthday melody';return;}
+  await audioCtx.resume();playNote();melodyTimer=setInterval(playNote,390);btn.textContent='♫ Pause birthday melody';
+}
+</script>
+</body>
+</html>
